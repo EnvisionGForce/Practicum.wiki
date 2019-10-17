@@ -1,0 +1,10 @@
+## Datasheets
+[ATMega328](http://ww1.microchip.com/downloads/en/DeviceDoc/ATmega48A-PA-88A-PA-168A-PA-328-P-DS-DS40002061A.pdf)
+  
+## Parts
+[LiPo Charger](https://www.sparkfun.com/products/15217)
+
+[ATMega328](https://www.digikey.com/product-detail/en/microchip-technology/ATMEGA328P-AU/ATMEGA328P-AU-ND/1832260)
+
+## Schematics
+[Arduino Sample Circuit](Practicum/Arduino-Pro-Mini-v14-1.pdf "Schematic PDF")
