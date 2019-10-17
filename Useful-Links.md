@@ -7,4 +7,4 @@
 [ATMega328](https://www.digikey.com/product-detail/en/microchip-technology/ATMEGA328P-AU/ATMEGA328P-AU-ND/1832260)
 
 ## Schematics
-[Arduino Sample Circuit](Practicum/Arduino-Pro-Mini-v14-1.pdf "Schematic PDF")
+[Arduino Sample Circuit](Arduino-Pro-Mini-v14-1.pdf "Schematic PDF")
