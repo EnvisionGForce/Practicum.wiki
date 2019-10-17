@@ -8,5 +8,7 @@
 
 [ATMega328](https://www.digikey.com/product-detail/en/microchip-technology/ATMEGA328P-AU/ATMEGA328P-AU-ND/1832260)
 
+[1Ah LiPo](https://www.sparkfun.com/products/13813)
+
 ## Schematics
 [Arduino Sample Circuit](https://github.com/EnvisionGForce/Practicum/blob/master/Arduino-Pro-Mini-v14-1.pdf)
