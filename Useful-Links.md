@@ -4,7 +4,7 @@
 ## Parts
 [LiPo Charger](https://www.sparkfun.com/products/15217)
 
-[AVR Programmer] (https://www.sparkfun.com/products/9825)
+[AVR Programmer](https://www.sparkfun.com/products/9825)
 
 [ATMega328](https://www.digikey.com/product-detail/en/microchip-technology/ATMEGA328P-AU/ATMEGA328P-AU-ND/1832260)
 
