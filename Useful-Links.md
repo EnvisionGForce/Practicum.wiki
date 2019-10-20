@@ -3,7 +3,7 @@
 
 [MIC5205 Voltage Regulator](http://ww1.microchip.com/downloads/en/DeviceDoc/20005785A.pdf)
   
-## Parts
+# Parts
 [LiPo Charger](https://www.sparkfun.com/products/15217)
 
 [AVR Programmer](https://www.sparkfun.com/products/9825)
@@ -12,5 +12,5 @@
 
 [1Ah LiPo](https://www.sparkfun.com/products/13813)
 
-## Schematics
+# Schematics
 [Arduino Sample Circuit](https://github.com/EnvisionGForce/Practicum/blob/master/Arduino-Pro-Mini-v14-1.pdf)
