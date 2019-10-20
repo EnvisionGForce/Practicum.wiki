@@ -9,6 +9,13 @@
 
 [IC - MPU-6050](https://www.sparkfun.com/products/10937)
 
+[ADXL345](https://www.sparkfun.com/products/9045)
+
+[ADXL335](https://www.sparkfun.com/products/9265)
+
+[LIS331HH](https://www.sparkfun.com/products/9755)
+
+
 ## Battery components
 
 [LiPo Charger](https://www.sparkfun.com/products/15217)
