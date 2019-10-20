@@ -4,13 +4,18 @@
 [MIC5205 Voltage Regulator](http://ww1.microchip.com/downloads/en/DeviceDoc/20005785A.pdf)
   
 # Parts
+
+## Battery components
+
 [LiPo Charger](https://www.sparkfun.com/products/15217)
+
+[1Ah LiPo](https://www.sparkfun.com/products/13813)
 
 [AVR Programmer](https://www.sparkfun.com/products/9825)
 
 [ATMega328](https://www.digikey.com/product-detail/en/microchip-technology/ATMEGA328P-AU/ATMEGA328P-AU-ND/1832260)
 
-[1Ah LiPo](https://www.sparkfun.com/products/13813)
+
 
 # Schematics
 [Arduino Sample Circuit](https://github.com/EnvisionGForce/Practicum/blob/master/Arduino-Pro-Mini-v14-1.pdf)
