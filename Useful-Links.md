@@ -20,7 +20,7 @@
 
 [LiPo Charger](https://www.sparkfun.com/products/15217)
 
-[1Ah LiPo](https://www.sparkfun.com/products/13813)
+[1Ah LiPo Battery](https://www.sparkfun.com/products/13813)
 
 ## Processor and programming
 
