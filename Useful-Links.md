@@ -5,6 +5,10 @@
   
 # Parts
 
+## Accelerometers
+
+[IC - MPU-6050] (https://www.sparkfun.com/products/10937)
+
 ## Battery components
 
 [LiPo Charger](https://www.sparkfun.com/products/15217)
