@@ -41,6 +41,6 @@
 
 [openGLCD](https://bitbucket.org/bperrybap/openglcd/wiki/Home)
 
-[Robo-Tronix](https://robo-tronix.weebly.com/uploads/2/3/2/1/23219916/glcd_interfacing.pdf)
+[Robo-Tronix (For AVR processors)](https://robo-tronix.weebly.com/uploads/2/3/2/1/23219916/glcd_interfacing.pdf)
 
 [More options here](https://playground.arduino.cc/Code/GLCDks0108/)
