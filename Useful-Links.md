@@ -26,7 +26,7 @@
 
 [Graphic LCD 128x64 STN LED Backlight](https://www.sparkfun.com/products/710)
 
-* ## Processor and programming
+* ## Microcontroller and programming
 
 [AVR Programmer](https://www.sparkfun.com/products/9825)
 
@@ -41,6 +41,6 @@
 
 [openGLCD](https://bitbucket.org/bperrybap/openglcd/wiki/Home)
 
-[Robo-Tronix (For AVR processors)](https://robo-tronix.weebly.com/uploads/2/3/2/1/23219916/glcd_interfacing.pdf)
+[Robo-Tronix (For AVR microcontrollers)](https://robo-tronix.weebly.com/uploads/2/3/2/1/23219916/glcd_interfacing.pdf)
 
 [More options here](https://playground.arduino.cc/Code/GLCDks0108/)
