@@ -5,7 +5,7 @@
   
 # Parts
 
-## Accelerometers
+* ## Accelerometers
 
 [IC - MPU-6050](https://www.sparkfun.com/products/10937)
 
@@ -16,17 +16,17 @@
 [LIS331HH](https://www.sparkfun.com/products/9755)
 
 
-## Battery components
+* ## Battery components
 
 [LiPo Charger](https://www.sparkfun.com/products/15217)
 
 [1Ah LiPo Battery](https://www.sparkfun.com/products/13813)
 
-## LCDs
+* ## LCDs
 
 [Graphic LCD 128x64 STN LED Backlight](https://www.sparkfun.com/products/710)
 
-## Processor and programming
+* ## Processor and programming
 
 [AVR Programmer](https://www.sparkfun.com/products/9825)
 
