@@ -39,4 +39,4 @@
 
 [Robo-Tronix](https://robo-tronix.weebly.com/uploads/2/3/2/1/23219916/glcd_interfacing.pdf)
 
-https://playground.arduino.cc/Code/GLCDks0108/
+[More options here](https://playground.arduino.cc/Code/GLCDks0108/)
