@@ -22,6 +22,10 @@
 
 [1Ah LiPo Battery](https://www.sparkfun.com/products/13813)
 
+## LCDs
+
+[Graphic LCD 128x64 STN LED Backlight](https://www.sparkfun.com/products/710)
+
 ## Processor and programming
 
 [AVR Programmer](https://www.sparkfun.com/products/9825)
