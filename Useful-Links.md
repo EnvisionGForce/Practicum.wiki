@@ -32,3 +32,7 @@
 
 # Schematics
 [Arduino Sample Circuit](https://github.com/EnvisionGForce/Practicum/blob/master/Arduino-Pro-Mini-v14-1.pdf)
+
+# LCD Arduino Libraries
+
+[openGLCD](https://bitbucket.org/bperrybap/openglcd/wiki/Home)
