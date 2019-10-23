@@ -1,3 +1,9 @@
+# Sparkfun Guides
+
+[ADXL345 Hookup Guide](https://learn.sparkfun.com/tutorials/adxl345-hookup-guide)
+
+[Pocket AVR Programmer Guide](https://learn.sparkfun.com/tutorials/pocket-avr-programmer-hookup-guide)
+
 # Datasheets
 [ATMega328](http://ww1.microchip.com/downloads/en/DeviceDoc/ATmega48A-PA-88A-PA-168A-PA-328-P-DS-DS40002061A.pdf)
 
@@ -32,7 +38,9 @@
 
 [ATMega328](https://www.digikey.com/product-detail/en/microchip-technology/ATMEGA328P-AU/ATMEGA328P-AU-ND/1832260)
 
+* ## Misc
 
+[Logic Level Converter](https://www.sparkfun.com/products/12009)
 
 # Schematics
 [Arduino Sample Circuit](https://github.com/EnvisionGForce/Practicum/blob/master/Arduino-Pro-Mini-v14-1.pdf)
